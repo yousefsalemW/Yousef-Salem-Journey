@@ -1,14 +1,28 @@
 <div align="center">
 
-# Yousef-Salem-Journey
+# Yousef Salem's Journey
 
-### A Living Learning Archive
+### A Living DevOps Learning Archive
 
-![Status](https://img.shields.io/badge/status-actively%20growing-1f6feb?style=flat-square)
-![Focus](https://img.shields.io/badge/focus-DevOps%20%7C%20Linux%20%7C%20Cloud-0b7285?style=flat-square)
-![Type](https://img.shields.io/badge/type-learning%20archive-6741d9?style=flat-square)
+![Status](https://img.shields.io/badge/status-actively%20growing-FF8C28?style=flat-square)
+![Focus](https://img.shields.io/badge/focus-DevOps%20%7C%20Linux%20%7C%20Cloud-F5CD49?style=flat-square)
+![Type](https://img.shields.io/badge/type-learning%20archive-2B2D31?style=flat-square)
+
+[![YouTube](https://img.shields.io/badge/YouTube-@yousef--salem-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yousef-salem)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yousef%20Salem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-salem-1a5757401)
+[![GitHub](https://img.shields.io/badge/GitHub-yousefsalemW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yousefsalemW)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF8C28?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-phi-beige-14.vercel.app/)
 
 </div>
+
+---
+
+## Now
+
+- **DevOps Engineer**, Cairo, Egypt.
+- Completed the **Senior Academy DevOps Engineer Program** (Jun – Aug 2026, 360 hours): DevOps Engineer, OpenShift Platform Engineer (DO180, DO280) and AWS Cloud Solution Architect Associate tracks, plus a DevOps workshop. Five of the projects below were built in this program.
+- Running a **YouTube channel** that explains DevOps in Arabic with English subtitles: [Mindset](https://youtu.be/gh6DgBEe7V0) and [Why DevOps](https://youtu.be/YvC4GUExgY8) are out, more on the way.
+- Still adding notes to this archive as I go deeper into each topic.
 
 ---
 
@@ -18,7 +32,7 @@ This repository is my learning archive. Not a course, not a portfolio, and not a
 
 I created it because reading is not the same as knowing, and knowing is not the same as being able to explain. Every time I study a subject, break something in a lab, hit an error I did not expect, or finally understand why a tool behaves the way it does, I write it down here. The act of documenting is what turns scattered reading into knowledge I can come back to six months later and still trust.
 
-Inside, you will find structured study material and notes across DevOps fundamentals, Linux administration, NGINX, Docker, Kubernetes, Helm, Ansible, AWS, OpenShift, plus the tools and concepts I met through real project work — Vault, Velero, HAProxy, SonarQube, Trivy, observability, Kubernetes networking, and AWS services. Alongside the study material, the archive now also points to the projects where that material was actually applied.
+Inside, you will find structured study material and notes across DevOps fundamentals, Linux administration, NGINX, Docker, Kubernetes, Helm, Ansible, AWS, OpenShift, plus the tools and concepts I met through real project work — Vault, Velero, HAProxy, SonarQube, Trivy, observability, Kubernetes networking, and AWS services. Alongside the study material, the archive points to the six projects where that material was actually applied.
 
 The journey is still in progress, and it is meant to stay that way. New technologies, new concepts, new mistakes, and deeper passes over topics I have already touched will keep being added. This archive is intentionally never finished.
 
@@ -44,15 +58,24 @@ This repository is the **Document** and **Share** part of that cycle — which i
 
 ---
 
-## Learning Architecture
+## The Journey at a Glance
 
-A knowledge map of how the learning paths are organized and how they relate. The `1-DevOps` path is sequential by design; everything in `2-DevOps-Tools-and-Concepts` was picked up independently, driven by practice — most of it by the project in `Projects/`.
+Three study folders, and one folder where that study turns into real projects. Click a project name under the picture to open its repository.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/journey-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/journey-light.png">
+  <img src="docs/journey-light.png" alt="The four folders of this repository (DevOps-Learning, Linux, OpenShift, Projects) and the six projects under Projects" width="100%">
+</picture>
 
 <p align="center">
-  <img src="docs/architecture.png" alt="Alnaqib's Journey — learning architecture: DevOps-Learning, Linux, OpenShift and Projects, with the ordered 1-DevOps path and the practice-driven tools and concepts track" width="100%">
+  <a href="https://github.com/yousefsalemW/DEVSECOPS-PLATFORM-EKS"><b>DevSecOps on EKS</b></a> ·
+  <a href="https://github.com/yousefsalemW/Vprofile-Secured-Orchestrator"><b>HA Kubernetes</b></a> ·
+  <a href="https://github.com/yousefsalemW/Vprofile-terraform-on-aws-"><b>AWS · Terraform</b></a> ·
+  <a href="https://github.com/yousefsalemW/containerization-with-Ansible"><b>Ansible</b></a> ·
+  <a href="https://github.com/yousefsalemW/vprofile-Dockerised"><b>Hardened Image</b></a> ·
+  <a href="#6-magistrala-iot-platform-volunteer"><b>Magistrala</b></a>
 </p>
-
-The ordering inside `1-DevOps` is deliberate; the tools and concepts track is not a sequence — each item entered the archive when a project needed it.
 
 ---
 
@@ -92,15 +115,26 @@ A self-contained platform track covering OpenShift from introduction and install
 
 ### `Projects/` — Where the learning gets applied
 
-The study folders answer "what does this tool do." This one answers "what happens when you actually use it." Each entry points to the project's own repository, where the code, the infrastructure, and the write-ups live.
+The study folders answer "what does this tool do." This one answers "what happens when you actually use it." Each folder points to the project's own repository, where the code, the infrastructure, and the write-ups live. See [Projects](#projects) below for all six.
 
 ---
 
 ## Projects
 
-### VProfile — DevSecOps Platform on EKS
+Five of these were built in the **Senior Academy DevOps Engineer Program** (Jun – Aug 2026). The sixth, Magistrala, was volunteer work. Each one links to its own repository with the full code and write-ups.
 
-**Repository:** [yousefsalemW/DEVSECOPS-PLATFORM-EKS](https://github.com/yousefsalemW/DEVSECOPS-PLATFORM-EKS)
+| # | Project | When | Stack |
+| :-- | :-- | :-- | :-- |
+| 1 | [DevSecOps Platform on Amazon EKS](https://github.com/yousefsalemW/DEVSECOPS-PLATFORM-EKS) | Jul – Aug 2026 | Terraform · EKS · Helm · Jenkins · SonarQube · Trivy · Vault · Velero |
+| 2 | [Self-Managed HA Kubernetes Cluster](https://github.com/yousefsalemW/Vprofile-Secured-Orchestrator) | Jul 2026 | kubeadm · CRI-O · Calico · HAProxy · RHEL 9 |
+| 3 | [AWS Infrastructure with Terraform](https://github.com/yousefsalemW/Vprofile-terraform-on-aws-) | Jun 2026 | Terraform · VPC · EC2 · ALB · RDS · ElastiCache · Amazon MQ · Route 53 |
+| 4 | [Configuration Management with Ansible](https://github.com/yousefsalemW/containerization-with-Ansible) | Jul – Aug 2026 | Ansible · Jenkins · Docker · Rocky Linux · Ubuntu |
+| 5 | [Hardened Container Image](https://github.com/yousefsalemW/vprofile-Dockerised) | Jul – Aug 2026 | Docker · multi-stage builds · Docker Compose |
+| 6 | Magistrala IoT Platform (volunteer) | Jan – Mar 2026 | Docker · Nginx · FastAPI · OpenAI Whisper |
+
+### 1. DevSecOps Platform on Amazon EKS
+
+**Repository:** [yousefsalemW/DEVSECOPS-PLATFORM-EKS](https://github.com/yousefsalemW/DEVSECOPS-PLATFORM-EKS) · *Senior Academy DevOps Engineer Program, Jul – Aug 2026*
 
 The VProfile multi-tier Java application (Tomcat, MySQL, Memcached, RabbitMQ, NGINX) taken from source to a running deployment on Amazon EKS, with the infrastructure, the pipeline, and the platform layer all treated as part of the work rather than afterthoughts.
 
@@ -118,12 +152,50 @@ Most of what sits in `2-DevOps-Tools-and-Concepts/` traces directly back to this
 
 The environment is currently torn down to stop cloud spend. Everything is reproducible from the Terraform and the bootstrap scripts in the project repository, and the write-ups there record the problems hit along the way, including the ones that took the longest to understand.
 
+### 2. Self-Managed High-Availability Kubernetes Cluster
+
+**Repository:** [yousefsalemW/Vprofile-Secured-Orchestrator](https://github.com/yousefsalemW/Vprofile-Secured-Orchestrator) · *Senior Academy DevOps Engineer Program, Jul 2026*
+
+- Bootstrapped a six-node cluster (three control-plane, three workers) on RHEL 9 with kubeadm, CRI-O and Calico from a single role-branching Bash script, with no managed control plane.
+- The control plane survives a node loss because it is initialised against an HAProxy TCP endpoint on port 6443 in mTLS pass-through mode, not a single node address.
+- The same load balancer serves application traffic against a health-checked NodePort.
+
+### 3. AWS Infrastructure with Terraform
+
+**Repository:** [yousefsalemW/Vprofile-terraform-on-aws-](https://github.com/yousefsalemW/Vprofile-terraform-on-aws-) · *Senior Academy DevOps Engineer Program, Jun 2026*
+
+- A two-availability-zone AWS environment built from first principles: 31 resource declarations across 21 single-concern Terraform files.
+- RDS MySQL Multi-AZ with encrypted storage, ElastiCache and Amazon MQ in private subnets behind an Application Load Balancer, a Route 53 private hosted zone, and a bastion as the single administrative entry point.
+- Six security groups chained by group reference rather than CIDR, so access stays correct when addresses change.
+
+### 4. Configuration Management with Ansible
+
+**Repository:** [yousefsalemW/containerization-with-Ansible](https://github.com/yousefsalemW/containerization-with-Ansible) · *Senior Academy DevOps Engineer Program, Jul – Aug 2026*
+
+- Ansible roles that dispatch on operating-system family to install Docker CE across a mixed Rocky Linux and Ubuntu fleet.
+- Driven from a Jenkins pipeline with an explicit post-deployment verification stage.
+
+### 5. Hardened Container Image
+
+**Repository:** [yousefsalemW/vprofile-Dockerised](https://github.com/yousefsalemW/vprofile-Dockerised) · *Senior Academy DevOps Engineer Program, Jul – Aug 2026*
+
+- A multi-stage build with a JRE rather than JDK runtime, to shrink the attack surface.
+- A dedicated non-login system user and removal of default servlets.
+- Write permissions scoped only to the directories the runtime needs.
+
+### 6. Magistrala IoT Platform (volunteer)
+
+*Volunteer technical contribution, Jan – Mar 2026, alongside Dr. Mohamed Abdelkarim, Embedded Systems Engineer, Cairo University. No public repository.*
+
+- Diagnosed and resolved a platform outage by tracing it through Docker networking, Nginx routing and database configuration, restoring availability without rebuilding the infrastructure.
+- Designed and deployed a containerised speech-to-text microservice on OpenAI Whisper and FastAPI for IoT device integration.
+
 ---
 
 ## Repository Structure
 
 ```text
-Alnaqib-s-Journey/
+Yousef-Salem-Journey/
 ├── DevOps-Learning/
 │   ├── 1-DevOps/
 │   │   ├── 1-Intro-DevOps/
@@ -172,8 +244,18 @@ Alnaqib-s-Journey/
 │   ├── 8-OpenShift-Limit_Range.pdf
 │   └── 9-OpenShift-Project_Template.pdf
 │
-└── Projects/
-    └── Vprofile-DEVSECOPS-PLATFORM-EKS/
+├── Projects/
+│   ├── Vprofile-DEVSECOPS-PLATFORM-EKS/
+│   ├── HA-Kubernetes-kubeadm/
+│   ├── AWS-Infrastructure-Terraform/
+│   ├── Ansible-Configuration-Management/
+│   ├── Hardened-Container-Image/
+│   └── Magistrala-IoT-Volunteer/
+│
+└── docs/
+    ├── journey-dark.png
+    ├── journey-light.png
+    └── gen_journey.py
 ```
 
 New folders and files are added as the journey continues, so this tree is a snapshot rather than a final layout.
@@ -231,10 +313,15 @@ Listed with an honest description of how far each one has been taken. Nothing he
 
 | Technology | Where | Level of engagement |
 | :-- | :-- | :-- |
-| **Terraform** | `Projects/Vprofile-DEVSECOPS-PLATFORM-EKS/` | Used to provision the VPC, EKS cluster, IAM roles and supporting AWS resources |
-| **Amazon EKS** | `Projects/Vprofile-DEVSECOPS-PLATFORM-EKS/` | Built and operated a private-endpoint cluster with IRSA and KMS-encrypted secrets |
-| **Jenkins** | `Projects/Vprofile-DEVSECOPS-PLATFORM-EKS/` | Built a multi-stage CI/CD pipeline: build, quality gate, scan, push, deploy, verify |
-| **Amazon ECR** | `Projects/Vprofile-DEVSECOPS-PLATFORM-EKS/` | Used as an immutable private registry with git-SHA based tagging |
+| **Terraform** | Projects 1 and 3 | Provisioned a VPC, a private EKS cluster, IAM/IRSA roles, and a two-AZ AWS environment with RDS, ElastiCache, Amazon MQ and Route 53 |
+| **Amazon EKS** | Project 1 | Built and operated a private-endpoint cluster with IRSA and KMS-encrypted secrets |
+| **kubeadm, CRI-O, Calico** | Project 2 | Bootstrapped a six-node self-managed HA cluster on RHEL 9 |
+| **HAProxy** | Project 2 | TCP load balancer in front of the API servers (mTLS pass-through) and the application NodePort |
+| **Jenkins** | Projects 1 and 4 | Multi-stage CI/CD: build, quality gate, scan, push, deploy, verify; and an Ansible-driven deployment pipeline |
+| **Ansible** | Project 4 | Roles that dispatch on OS family across Rocky Linux and Ubuntu |
+| **Docker** | Projects 1, 4, 5 and 6 | Multi-stage, hardened images; containerised services |
+| **Amazon ECR** | Project 1 | Immutable private registry with git-SHA based tagging |
+| **Vault, Velero, Prometheus, Grafana** | Project 1 | Installed and run as platform add-ons on EKS |
 
 ---
 
@@ -256,20 +343,30 @@ This archive has no finish line, and that is the design.
 
 Every new technology I pick up, every project that pushes me into unfamiliar territory, every problem I have to debug properly, and every second pass over a topic I only half understood the first time will be added here. Existing notes get corrected when I learn I was wrong. Sections get deeper rather than being declared done, and `Projects/` grows as the study folders turn into things that actually run.
 
-Which is exactly why it is called **Alnaqib's Journey** and not "Alnaqib's DevOps Course." A course ends. A journey has a next step, and the next step is always being worked on.
+Which is exactly why it is called **Yousef Salem's Journey** and not "Yousef Salem's DevOps Course." A course ends. A journey has a next step, and the next step is always being worked on.
 
 ---
 
-## Author
+## Connect
 
-**Yousef Salem** — *Junior DevOps Engineer*
-Signed as **ALnaqib**
+**Yousef Salem** — *DevOps Engineer*
 
-[![GitHub](https://img.shields.io/badge/GitHub-yousefsalemW-181717?style=flat-square&logo=github)](https://github.com/yousefsalemW)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yousef--salem-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yousef-salem-1a5757401)
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-alnaqib-2496ED?style=flat-square&logo=docker)](https://hub.docker.com/u/alnaqib)
+Building hands-on DevOps experience through real projects, real clusters, and real failures, documenting all of it here, and explaining it on YouTube.
 
-Building hands-on DevOps experience through real projects, real clusters, and real failures — and documenting all of it here as I go.
+**Work**
+
+[![YouTube](https://img.shields.io/badge/YouTube-@yousef--salem-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@yousef-salem)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yousef%20Salem-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-salem-1a5757401)
+[![GitHub](https://img.shields.io/badge/GitHub-yousefsalemW-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yousefsalemW)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--phi--beige--14.vercel.app-FF8C28?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-phi-beige-14.vercel.app/)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-alnaqib-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/u/alnaqib)
+
+**Social**
+
+[![Instagram](https://img.shields.io/badge/Instagram-@yousef__salem777-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/yousef_salem777)
+[![TikTok](https://img.shields.io/badge/TikTok-@yousef__salem777-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@yousef_salem777)
+[![X](https://img.shields.io/badge/X-@Yousef__Salem777-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Yousef_Salem777)
+[![Facebook](https://img.shields.io/badge/Facebook-Yousef%20Salem-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596587133583)
 
 ---
 
