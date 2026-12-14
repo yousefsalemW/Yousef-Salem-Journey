@@ -18,10 +18,10 @@ def make2(theme):
         x=140+i*(fw+gap);y=60;pj=name=="Projects"
         b.append(folder(x,y,fw,190,c["p_back"] if pj else c["f_back"],c["p_front"] if pj else c["f_front"]))
         b.append(f'<text x="{x+fw/2}" y="{y+250}" {F} font-size="26" font-weight="700" fill="{c["txt"]}" text-anchor="middle">{name}</text>')
-        b.append(f'<text x="{x+fw/2}" y="{y+284}" {F} font-size="18" font-weight="500" fill="{c["mut"]}" text-anchor="middle">{sub}</text>')
+        b.append(f'<text x="{x+fw/2}" y="{y+290}" {F} font-size="24" font-weight="600" fill="{c["mut"]}" text-anchor="middle">{sub}</text>')
     px=140+3*(fw+gap)+fw/2  # projects folder center
     by=410; cw=196; cg=(W-280-6*cw)/5
-    b.append(f'<path d="M{px} 360 V{by}" stroke="{c["p_front"]}" stroke-width="2.5"/>')
+    b.append(f'<path d="M{px} 372 V{by}" stroke="{c["p_front"]}" stroke-width="2.5"/>')
     xs=[140+k*(cw+cg)+cw/2 for k in range(6)]
     b.append(f'<path d="M{xs[0]} {by} H{xs[-1]}" stroke="{c["p_front"]}" stroke-width="2.5"/>')
     for k,(x,p) in enumerate(zip(xs,PR)):
